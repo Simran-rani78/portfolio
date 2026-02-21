@@ -26,13 +26,10 @@ const app = () => {
             }
         });
     });
-    // Dynamic Year
     const yearSpan = document.getElementById('year');
     if (yearSpan) {
         yearSpan.textContent = new Date().getFullYear();
     }
-
-    // Scroll to Top Button
     const scrollTopBtn = document.getElementById("scrollTopBtn");
 
     if (scrollTopBtn) {
